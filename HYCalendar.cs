@@ -14,5 +14,10 @@ namespace HotelYnCierto
         {
             InitializeComponent();
         }
+
+        private void HYCalendar_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

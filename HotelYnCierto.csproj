@@ -6,11 +6,24 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>True</UseWPF>
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="AW.FontAwesome.WPF" Version="6.3.0" />
+    <PackageReference Include="Bunifu.Charts.WinForms" Version="3.1.0" />
+    <PackageReference Include="Bunifu.Dataviz.WinForms" Version="2.2.1" />
+    <PackageReference Include="Bunifu.UI.WinForms" Version="9.1.0" />
     <PackageReference Include="Guna.UI2.WinForms" Version="2.0.4.7" />
+    <PackageReference Include="Hourglass" Version="1.0.2" />
+    <PackageReference Include="Jenga.NET" Version="4.0.0" />
+    <PackageReference Include="MahApps.Metro.IconPacks.Material" Version="6.2.1" />
     <PackageReference Include="MaterialSkin.2" Version="2.3.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CalendarHotelYncierto\CalendarHotelYncierto.csproj" />
   </ItemGroup>
 
   <ItemGroup>

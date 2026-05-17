@@ -117,4 +117,21 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <metadata name="bunifuFormDock1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="bunifuPanel1.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAABOYAAAAsCAYAAADBwLfrAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAGFSURBVHhe7dtBCoNAEEVB73+euV/CLAxIXGq/TRVI8jzC
+        xz4OAAAAAKCz1vqcj9Zaa6211lprrbXW+p3e/3/+XgAAAAAAr7hscYY5AAAAAAgY5gAAAABghi0OAAAA
+        AAJOWQEAAAAgYJgDAAAAgJphDgAAAABm2OIAAAAAIOCUFQAAAAAChjkAAAAAqBnmAAAAAGCGLQ4AAAAA
+        Ak5ZAQAAACBgmAMAAACAmmEOAAAAAGbY4gAAAAAg4JQVAAAAAAKGOQAAAACoGeYAAAAAYIYtDgAAAAAC
+        TlkBAAAAIGCYAwAAAICaYQ4AAAAAZtjiAAAAACDglBUAAAAAAoY5AAAAAKgZ5gAAAABghi0OAAAAAAJO
+        WQEAAAAgYJgDAAAAgJphDgAAAABm2OIAAAAAIOCUFQAAAAAChjkAAAAAqBnmAAAAAGCGLQ4AAAAAAk5Z
+        AQAAACBgmAMAAACAmmEOAAAAAGb4Yg4AAAAAArdb3H55PlprrbXWWmuttdZa6+d7/wIAAAAAkS+rE32K
+        JLs49QAAAABJRU5ErkJggg==
+</value>
+  </data>
 </root>

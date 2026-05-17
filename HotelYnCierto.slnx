@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../CalendarHotelYncierto/CalendarHotelYncierto.csproj" Id="b21a4809-0f25-4b3d-b619-cdbc24c61e13" />
+  <Project Path="../WPFCalendar/WPFCalendar.csproj" Id="1d63927c-a039-43cd-bd38-c81854e270c2" />
   <Project Path="HotelYnCierto.csproj" />
 </Solution>
